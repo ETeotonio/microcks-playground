@@ -1,0 +1,15 @@
+name,productType,ticker,description,currency,riskProfile,issuer,minInvestment
+Apple Inc.,stock,AAPL,Leading technology company specializing in consumer electronics,USD,medium,Apple,100
+Microsoft Corporation,stock,MSFT,Software and cloud computing services provider,USD,medium,Microsoft,100
+Tesla Inc.,stock,TSLA,Electric vehicle and renewable energy company,USD,high,Tesla,150
+US Treasury Bond 10Y,bond,USDT10,10-year US Government Treasury bond,USD,low,US Government,1000
+Corporate Bond Series A,bond,CORP-A,Investment grade corporate bond,USD,medium,Corporate Finance Ltd,5000
+Tech Growth Fund,fund,TGROW,Technology sector focused mutual fund,USD,high,Vanguard,500
+Balanced Portfolio Fund,fund,BLNC,Conservative balanced investment fund,USD,low,Fidelity,250
+Oil Futures,derivative,CLF21,Crude oil futures contract,USD,very_high,NYMEX,2000
+EUR/USD Currency Option,derivative,EURU,European to US dollar option contract,USD,high,InterBank,1500
+S&P 500 Index Fund,fund,SPY,S&P 500 index tracking fund,USD,medium,SPY,1000
+Meta Platforms Inc.,stock,META,Social media and technology company,USD,high,Meta,150
+Amazon.com Inc.,stock,AMZN,E-commerce and cloud services,USD,medium,Amazon,200
+Nvidia Corporation,stock,NVDA,Graphics processing and AI chip manufacturer,USD,high,Nvidia,120
+Google (Alphabet),stock,GOOGL,Search engine and advertising technology,USD,medium,Alphabet,200
